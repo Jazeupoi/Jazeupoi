@@ -48,7 +48,7 @@ Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows
 | 🔧 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
 | 👍 | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
 | 👍 | [#27801](https://github.com/boykopovar/AnyPS5/pull/27801) | libkernel: `sceKernelRaiseException` waits while the target thread blocks the signal (tested on Windows, Linux and macOS) |
-| 🟡 | [#28369](https://github.com/boykopovar/AnyPS5/pull/28369) | libkernel: timed waits keep `errno` on macOS (`guest_event_flag_wake` aborted on every run) |
+| 👍 | [#28369](https://github.com/boykopovar/AnyPS5/pull/28369) | libkernel: timed waits keep `errno` on macOS (`guest_event_flag_wake` aborted on every run) |
 | 👍 | [#28373](https://github.com/boykopovar/AnyPS5/pull/28373) | Tests: the `bad_alloc` check keeps its oversized allocation under clang (`guest_libstdcxx_dll_throws_badalloc` failed on every run on macOS) |
 | 🟡 | [#28393](https://github.com/boykopovar/AnyPS5/pull/28393) | AGC tests: the border colour register test skips instead of aborting on GPUs without custom border colours (MoltenVK) |
 
