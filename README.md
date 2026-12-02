@@ -97,11 +97,12 @@ Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows
 </details>
 
 <details>
-<summary><b>Game reports (11)</b></summary>
+<summary><b>Game reports (12)</b></summary>
 
 | Game | Result |
 |---|---|
 | [PS5SX2](https://github.com/boykopovar/AnyPS5/pull/27140#pullrequestreview-6072198106) | Its PS2 system menu stops at four points on Windows: PCSX2's fastmem faults (#26653), a SIGPROF from its own profiler (#27140), a `v_interp_mov` P10 read (#1413, fixed by #27327) and NGG line lists (#26600). With the four, and no local workaround, it reaches its language screen at ~10 FPS; without #26600 or #27140 it stops 2 of 2 times. [Where the frame goes](https://github.com/boykopovar/AnyPS5/issues/25912#issuecomment-7198082557): 38 GPU round trips per frame |
+| [SmartTube](https://github.com/boykopovar/AnyPS5/discussions/17046#discussioncomment-20075554) | Windows / RTX 2060: builds its home feed and reaches its Sign in page with the QR and device code at 60 FPS on `main` since 2026-12-01 (it used to stay on "Loading code...") |
 | [15 mesh-shader titles](https://github.com/boykopovar/AnyPS5/pull/17611#pullrequestreview-6006646487) | With #17611 on macOS, 8 that stopped on `main` now start (SpeedBreaker, PSXS5, SwanStation, DevilutionX, PSFlyCast, OGBox, Mario 64, FBNeo); the four N64 recompilations ask for 8x MSAA, which the Mac does not offer |
 | [Crux2](https://github.com/boykopovar/AnyPS5/discussions/18182#discussioncomment-19796785) | First macOS report: needs `ROSETTA_ADVERTISE_AVX=1` to pass its AVX2 check, then stops at its first present on mesh shaders (#17611) |
 | Afterglow ([macOS](https://github.com/boykopovar/AnyPS5/discussions/13019#discussioncomment-19797074), [Windows](https://github.com/boykopovar/AnyPS5/discussions/13019#discussioncomment-19730524), [cause on NVIDIA](https://github.com/boykopovar/AnyPS5/discussions/13019#discussioncomment-19830592)) | macOS: the Metal compiler runs out of memory on a 30 MB MSL shader; `APS5_FAST_F32=1` shrinks it to 7–9 MB and it compiles, but the title still exits before its first frame. Windows / RTX 2060: the NVIDIA driver takes ~40 s to compile the pipeline of its large pixel shader, while the title gives up after 2 s, so the compile never finishes or gets cached; once it has been compiled, the title starts at 60 FPS |
