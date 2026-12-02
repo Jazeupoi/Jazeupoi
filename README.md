@@ -8,27 +8,31 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
 </p>
 
-### Contributing to [AnyPS5](https://github.com/boykopovar/AnyPS5)
+<p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
-Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows with an NVIDIA RTX 2060, and on Linux (Ubuntu 24.04 under WSL2 on the same PC).
+<p align="center">
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 18 merged, 9 in review, 20 reports" width="55%"></a>
+</p>
 
-#### Highlights
+### Highlights
 
-| | Result |
-|---|---|
-| 🎮 | PS5SX2 (PCSX2 port) boots its PS2 BIOS to the language screen on Windows / RTX 2060 ([#26600](https://github.com/boykopovar/AnyPS5/pull/26600), [#26653](https://github.com/boykopovar/AnyPS5/pull/26653) merged, with #27327 and #27140) |
-| 🎮 | ProsperoCraft (Minecraft Java launcher): its Java runtime starts and its downloads finish on Windows ([#27330](https://github.com/boykopovar/AnyPS5/pull/27330), [#26653](https://github.com/boykopovar/AnyPS5/pull/26653) merged) |
-| 🎮 | osu! no longer closes after 2 s on macOS; with #17611 a map plays at 55–60 FPS ([#24792](https://github.com/boykopovar/AnyPS5/pull/24792), merged) |
-| 🎮 | Syobon Action from 7.5 to 29.5 FPS under Rosetta ([#21766](https://github.com/boykopovar/AnyPS5/pull/21766), merged) |
-| 🎮 | Half-Life (XashPS5) reaches its first map on macOS (with #17611) and on Windows at 60 FPS ([#25658](https://github.com/boykopovar/AnyPS5/pull/25658), merged) |
+- **PS5SX2** (PCSX2 port) boots its PS2 BIOS to the language screen on Windows, with #27327 and #27140 · [#26600](https://github.com/boykopovar/AnyPS5/pull/26600), [#26653](https://github.com/boykopovar/AnyPS5/pull/26653)
+- **ProsperoCraft** (Minecraft Java launcher): its Java runtime starts and its downloads finish on Windows · [#27330](https://github.com/boykopovar/AnyPS5/pull/27330)
+- **osu!** no longer closes after 2 s on macOS; with #17611 a map plays at 55-60 FPS · [#24792](https://github.com/boykopovar/AnyPS5/pull/24792)
+- **llama.cpp**: Vulkan `ROUND` now gives the same result as the CPU, with a test that caught it · [#33528](https://github.com/ggml-org/llama.cpp/pull/33528)
+
+### Details
 
 <details>
-<summary><b>More results (7)</b></summary>
+<summary><b>AnyPS5 · more results (9)</b></summary>
 
 | | Result |
 |---|---|
+| 🎮 | Syobon Action from 7.5 to 29.5 FPS under Rosetta ([#21766](https://github.com/boykopovar/AnyPS5/pull/21766), merged) |
+| 🎮 | Half-Life (XashPS5) reaches its first map on macOS (with #17611) and on Windows at 60 FPS ([#25658](https://github.com/boykopovar/AnyPS5/pull/25658), merged) |
 | 🎮 | Savage Wind (Breath of the Wild port) no longer crashes at startup on macOS ([#25091](https://github.com/boykopovar/AnyPS5/pull/25091), merged) |
 | 🔍 | GBCXY (Game Boy emulator) freeze traced to the known use-after-free of #8648: a third title, and it hangs instead of stopping ([comment](https://github.com/boykopovar/AnyPS5/issues/8648#issuecomment-7230452401)) |
 | 🔍 | PS5SX2 frame time measured: 38 GPU round trips per frame, and a fast/slow start mode ([#25912](https://github.com/boykopovar/AnyPS5/issues/25912#issuecomment-7216827537)) |
@@ -39,7 +43,8 @@ Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows
 
 </details>
 
-#### Pull requests in review
+<details>
+<summary><b>AnyPS5 · pull requests in review (9)</b></summary>
 
 | | Pull request | What it does |
 |---|---|---|
@@ -55,8 +60,10 @@ Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows
 
 👍 approved · 🟡 in review · 🔧 changes made, waiting for re-review
 
+</details>
+
 <details>
-<summary><b>Merged pull requests (18)</b></summary>
+<summary><b>AnyPS5 · merged pull requests (18)</b></summary>
 
 | | Pull request | What it does |
 |---|---|---|
@@ -82,7 +89,7 @@ Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows
 </details>
 
 <details>
-<summary><b>Bug reports (7)</b></summary>
+<summary><b>AnyPS5 · bug reports (7)</b></summary>
 
 | Issue | Found |
 |---|---|
@@ -97,7 +104,7 @@ Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows
 </details>
 
 <details>
-<summary><b>Game reports (13)</b></summary>
+<summary><b>AnyPS5 · game reports (13)</b></summary>
 
 | Game | Result |
 |---|---|
@@ -117,4 +124,11 @@ Building, testing and fixing it on an Apple M4 (Rosetta 2, MoltenVK), on Windows
 
 </details>
 
-I also test other contributors' pull requests on macOS and Windows, with Vulkan validation and negative controls.
+<details>
+<summary><b>llama.cpp · pull requests (1)</b></summary>
+
+| | Pull request | What it does |
+|---|---|---|
+| 👍 | [#33528](https://github.com/ggml-org/llama.cpp/pull/33528) | Vulkan: `ROUND` matches `roundf` for 0.49999997 and odd integers in [2^23, 2^24), with an exact-match test that fails on `master` |
+
+</details>
