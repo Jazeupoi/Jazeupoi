@@ -26,8 +26,10 @@
 
 ### Details
 
+#### AnyPS5
+
 <details>
-<summary><b>AnyPS5 · more results (9)</b></summary>
+<summary>🏆 <b>More results</b> (9)</summary>
 
 | | Result |
 |---|---|
@@ -44,7 +46,7 @@
 </details>
 
 <details>
-<summary><b>AnyPS5 · pull requests in review (9)</b></summary>
+<summary>🔄 <b>Pull requests in review</b> (9)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
@@ -63,7 +65,7 @@
 </details>
 
 <details>
-<summary><b>AnyPS5 · merged pull requests (18)</b></summary>
+<summary>✅ <b>Merged pull requests</b> (18)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
@@ -89,7 +91,7 @@
 </details>
 
 <details>
-<summary><b>AnyPS5 · bug reports (7)</b></summary>
+<summary>🐞 <b>Bug reports</b> (7)</summary>
 
 | Issue | Found |
 |---|---|
@@ -104,7 +106,7 @@
 </details>
 
 <details>
-<summary><b>AnyPS5 · game reports (13)</b></summary>
+<summary>🎮 <b>Game reports</b> (13)</summary>
 
 | Game | Result |
 |---|---|
@@ -124,8 +126,10 @@
 
 </details>
 
+#### llama.cpp
+
 <details>
-<summary><b>llama.cpp · pull requests (1)</b></summary>
+<summary>🔄 <b>Pull requests in review</b> (1)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
