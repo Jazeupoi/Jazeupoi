@@ -14,7 +14,7 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 18 merged, 9 in review, 20 reports" width="55%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 19 merged, 8 in review, 20 reports" width="55%"></a>
 </p>
 
 ### Highlights
@@ -46,12 +46,11 @@
 </details>
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (9)</summary>
+<summary>🔄 <b>Pull requests in review</b> (8)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
 | 👍 | [#24311](https://github.com/boykopovar/AnyPS5/pull/24311) | `guest_math`: read only the standard exception flags (failed on every macOS run) |
-| 👍 | [#24967](https://github.com/boykopovar/AnyPS5/pull/24967) | Relinker: macOS loads games at 0x400000 (Ruffle Flash no longer crashes) |
 | 👍 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
 | 👍 | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
 | 🟡 | [#27801](https://github.com/boykopovar/AnyPS5/pull/27801) | libkernel: `sceKernelRaiseException` waits while the target thread blocks the signal (tested on Windows, Linux and macOS) |
@@ -65,10 +64,11 @@
 </details>
 
 <details>
-<summary>✅ <b>Merged pull requests</b> (18)</summary>
+<summary>✅ <b>Merged pull requests</b> (19)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| ✅ | [#24967](https://github.com/boykopovar/AnyPS5/pull/24967) | Relinker: macOS loads games at 0x400000 (Ruffle Flash no longer crashes) |
 | ✅ | [#26593](https://github.com/boykopovar/AnyPS5/pull/26593) | Shader: an image a shader stores to is read back through its storage binding |
 | ✅ | [#22572](https://github.com/boykopovar/AnyPS5/pull/22572) | AGC: reject command-buffer jump loops at once (`agc_driver` 24–194 s → 12 s) |
 | ✅ | [#26600](https://github.com/boykopovar/AnyPS5/pull/26600) | AGC: NGG vertex programs draw line lists (PS5SX2's PS2 menu) |
