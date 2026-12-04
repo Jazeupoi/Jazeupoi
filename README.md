@@ -14,7 +14,7 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 19 merged, 8 in review, 20 reports" width="55%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 20 merged, 8 in review, 20 reports" width="55%"></a>
 </p>
 
 ### Highlights
@@ -55,19 +55,20 @@
 | 👍 | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
 | 🟡 | [#27801](https://github.com/boykopovar/AnyPS5/pull/27801) | libkernel: `sceKernelRaiseException` waits while the target thread blocks the signal (tested on Windows, Linux and macOS) |
 | 👍 | [#28369](https://github.com/boykopovar/AnyPS5/pull/28369) | libkernel: timed waits keep `errno` on macOS (`guest_event_flag_wake` aborted on every run) |
-| 👍 | [#28373](https://github.com/boykopovar/AnyPS5/pull/28373) | Tests: the `bad_alloc` check keeps its oversized allocation under clang (`guest_libstdcxx_dll_throws_badalloc` failed on every run on macOS) |
-| 🟡 | [#28393](https://github.com/boykopovar/AnyPS5/pull/28393) | AGC tests: the border colour register test skips instead of aborting on GPUs without custom border colours (MoltenVK) |
+| 👍 | [#28393](https://github.com/boykopovar/AnyPS5/pull/28393) | AGC tests: the border colour register test skips instead of aborting on GPUs without custom border colours (MoltenVK) |
 | 👍 | [#28511](https://github.com/boykopovar/AnyPS5/pull/28511) | AGC tests: the null image tests no longer fail on GPUs without null descriptors (MoltenVK), where the image size query reads the 1×1 placeholder |
+| 👍 | [#28752](https://github.com/boykopovar/AnyPS5/pull/28752) | Windows: the last four host shared mutexes (pthread semaphore registry, AGC map import gate, user service callbacks, rejected texture cache) are primed, so a concurrent first lock still excludes |
 
 👍 approved · 🟡 in review · 🔧 changes made, waiting for re-review
 
 </details>
 
 <details>
-<summary>✅ <b>Merged pull requests</b> (19)</summary>
+<summary>✅ <b>Merged pull requests</b> (20)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| ✅ | [#28373](https://github.com/boykopovar/AnyPS5/pull/28373) | Tests: the `bad_alloc` check keeps its oversized allocation under clang (`guest_libstdcxx_dll_throws_badalloc` failed on every run on macOS) |
 | ✅ | [#24967](https://github.com/boykopovar/AnyPS5/pull/24967) | Relinker: macOS loads games at 0x400000 (Ruffle Flash no longer crashes) |
 | ✅ | [#26593](https://github.com/boykopovar/AnyPS5/pull/26593) | Shader: an image a shader stores to is read back through its storage binding |
 | ✅ | [#22572](https://github.com/boykopovar/AnyPS5/pull/22572) | AGC: reject command-buffer jump loops at once (`agc_driver` 24–194 s → 12 s) |
