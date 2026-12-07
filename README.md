@@ -22,7 +22,7 @@
 - **PS5SX2** (PCSX2 port) boots its PS2 BIOS to the language screen on Windows, with #27327 and #27140 · [#26600](https://github.com/boykopovar/AnyPS5/pull/26600), [#26653](https://github.com/boykopovar/AnyPS5/pull/26653)
 - **ProsperoCraft** (Minecraft Java launcher): its Java runtime starts and its downloads finish on Windows · [#27330](https://github.com/boykopovar/AnyPS5/pull/27330)
 - **osu!** no longer closes after 2 s on macOS; with #17611 a map plays at 55-60 FPS · [#24792](https://github.com/boykopovar/AnyPS5/pull/24792)
-- **llama.cpp**: Vulkan `ROUND` now gives the same result as the CPU, with a test that caught it · [#33528](https://github.com/ggml-org/llama.cpp/pull/33528)
+- **llama.cpp**: Vulkan `ROUND` now gives the same result as the CPU · [#33528](https://github.com/ggml-org/llama.cpp/pull/33528) (merged)
 
 ### Details
 
@@ -52,7 +52,7 @@
 |---|---|---|
 | 👍 | [#24311](https://github.com/boykopovar/AnyPS5/pull/24311) | `guest_math`: read only the standard exception flags (failed on every macOS run) |
 | 👍 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
-| 🔧 | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
+| 👍 | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
 | 🟡 | [#27801](https://github.com/boykopovar/AnyPS5/pull/27801) | libkernel: `sceKernelRaiseException` waits while the target thread blocks the signal (tested on Windows, Linux and macOS) |
 | 👍 | [#28369](https://github.com/boykopovar/AnyPS5/pull/28369) | libkernel: timed waits keep `errno` on macOS (`guest_event_flag_wake` aborted on every run) |
 | 👍 | [#28752](https://github.com/boykopovar/AnyPS5/pull/28752) | Windows: the last four host shared mutexes (pthread semaphore registry, AGC map import gate, user service callbacks, rejected texture cache) are primed, so a concurrent first lock still excludes |
@@ -130,10 +130,10 @@
 #### llama.cpp
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (1)</summary>
+<summary>✅ <b>Merged pull requests</b> (1)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
-| 👍 | [#33528](https://github.com/ggml-org/llama.cpp/pull/33528) | Vulkan: `ROUND` matches `roundf` for 0.49999997 and odd integers in [2^23, 2^24), with an exact-match test that fails on `master` |
+| ✅ | [#33528](https://github.com/ggml-org/llama.cpp/pull/33528) | Vulkan: `ROUND` matches `roundf` for 0.49999997 and odd integers in [2^23, 2^24) |
 
 </details>
