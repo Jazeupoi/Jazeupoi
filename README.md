@@ -14,7 +14,8 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 22 merged, 6 in review, 20 reports" width="55%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 22 merged, 6 in review, 20 reports" width="48%"></a>
+  <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 1 merged, 0 in review, 3 reviews" width="48%"></a>
 </p>
 
 ### Highlights
