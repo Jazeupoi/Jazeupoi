@@ -14,8 +14,8 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 22 merged, 6 in review, 20 reports" width="48%"></a>
-  <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 1 merged, 2 in review, 3 reviews" width="48%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 23 merged, 5 in review, 20 reports" width="48%"></a>
+  <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 2 merged, 1 in review, 3 reviews" width="48%"></a>
 </p>
 
 ### Highlights
@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (6)</summary>
+<summary>🔄 <b>Pull requests in review</b> (5)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
@@ -55,7 +55,6 @@
 | 👍 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
 | 👍 | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
 | 🟡 | [#27801](https://github.com/boykopovar/AnyPS5/pull/27801) | libkernel: `sceKernelRaiseException` waits while the target thread blocks the signal (tested on Windows, Linux and macOS) |
-| 👍 | [#28369](https://github.com/boykopovar/AnyPS5/pull/28369) | libkernel: timed waits keep `errno` on macOS (`guest_event_flag_wake` aborted on every run) |
 | 👍 | [#28752](https://github.com/boykopovar/AnyPS5/pull/28752) | Windows: the last four host shared mutexes (pthread semaphore registry, AGC map import gate, user service callbacks, rejected texture cache) are primed, so a concurrent first lock still excludes |
 
 👍 approved · 🟡 in review · 🔧 changes made, waiting for re-review
@@ -63,10 +62,11 @@
 </details>
 
 <details>
-<summary>✅ <b>Merged pull requests</b> (22)</summary>
+<summary>✅ <b>Merged pull requests</b> (23)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| ✅ | [#28369](https://github.com/boykopovar/AnyPS5/pull/28369) | libkernel: timed waits keep `errno` on macOS (`guest_event_flag_wake` aborted on every run) |
 | ✅ | [#28511](https://github.com/boykopovar/AnyPS5/pull/28511) | AGC tests: the null image tests no longer fail on GPUs without null descriptors (MoltenVK), where the image size query reads the 1×1 placeholder |
 | ✅ | [#28393](https://github.com/boykopovar/AnyPS5/pull/28393) | AGC tests: the border colour register test skips instead of aborting on GPUs without custom border colours (MoltenVK) |
 | ✅ | [#28373](https://github.com/boykopovar/AnyPS5/pull/28373) | Tests: the `bad_alloc` check keeps its oversized allocation under clang (`guest_libstdcxx_dll_throws_badalloc` failed on every run on macOS) |
@@ -131,22 +131,22 @@
 #### llama.cpp
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (2)</summary>
+<summary>🔄 <b>Pull requests in review</b> (1)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
 | 🟡 | [#34001](https://github.com/ggml-org/llama.cpp/pull/34001) | WebGPU: `ROUND` matches `roundf` for 0.49999997 and odd integers in [2^23, 2^24), and the exact-compare test from #33528 comes back (fails on `master`, passes with the fix on an RTX 2060) |
-| 🟡 | [#34005](https://github.com/ggml-org/llama.cpp/pull/34005) | WebGPU: `CUMSUM` follows row strides and indexes rows past 65535, so the non-contiguous cases from #33576 and a new 90000-row test pass (fail on `master`, pass with the fix on an RTX 2060) |
 
 🟡 in review
 
 </details>
 
 <details>
-<summary>✅ <b>Merged pull requests</b> (1)</summary>
+<summary>✅ <b>Merged pull requests</b> (2)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| ✅ | [#34005](https://github.com/ggml-org/llama.cpp/pull/34005) | WebGPU: `CUMSUM` follows row strides and indexes rows past 65535, so the non-contiguous cases from #33576 and a new 90000-row test pass (fail on `master`, pass with the fix on an RTX 2060) |
 | ✅ | [#33528](https://github.com/ggml-org/llama.cpp/pull/33528) | Vulkan: `ROUND` matches `roundf` for 0.49999997 and odd integers in [2^23, 2^24) |
 
 </details>
