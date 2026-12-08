@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 23 merged, 5 in review, 20 reports" width="48%"></a>
-  <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 2 merged, 1 in review, 3 reviews" width="48%"></a>
+  <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 2 merged, 2 in review, 3 reviews" width="48%"></a>
 </p>
 
 ### Highlights
@@ -131,11 +131,12 @@
 #### llama.cpp
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (1)</summary>
+<summary>🔄 <b>Pull requests in review</b> (2)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
 | 🟡 | [#34001](https://github.com/ggml-org/llama.cpp/pull/34001) | WebGPU: `ROUND` matches `roundf` for 0.49999997 and odd integers in [2^23, 2^24), and the exact-compare test from #33528 comes back (fails on `master`, passes with the fix on an RTX 2060) |
+| 🟡 | [#34103](https://github.com/ggml-org/llama.cpp/pull/34103) | Sampling: backend top-p and min-p keep `min_keep` tokens, and min-p = 1 keeps the top token instead of none, as on the CPU (#32141; the new test fails on `master` and passes with the fix on CPU and an RTX 2060) |
 
 🟡 in review
 
