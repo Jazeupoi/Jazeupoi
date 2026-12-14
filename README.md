@@ -14,7 +14,7 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 24 merged, 4 in review, 20 reports" width="48%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 27 merged, 2 in review, 20 reports" width="48%"></a>
   <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 2 merged, 2 in review, 3 reviews" width="48%"></a>
 </p>
 
@@ -47,13 +47,11 @@
 </details>
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (4)</summary>
+<summary>🔄 <b>Pull requests in review</b> (2)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
-| 👍 | [#24311](https://github.com/boykopovar/AnyPS5/pull/24311) | `guest_math`: read only the standard exception flags (failed on every macOS run) |
 | 👍 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
-| 👍 | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
 | 👍 | [#28752](https://github.com/boykopovar/AnyPS5/pull/28752) | Windows: the last four host shared mutexes (pthread semaphore registry, AGC map import gate, user service callbacks, rejected texture cache) are primed, so a concurrent first lock still excludes |
 
 👍 approved · 🟡 in review · 🔧 changes made, waiting for re-review
@@ -61,10 +59,13 @@
 </details>
 
 <details>
-<summary>✅ <b>Merged pull requests</b> (24)</summary>
+<summary>✅ <b>Merged pull requests</b> (27)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| ✅ | [#30213](https://github.com/boykopovar/AnyPS5/pull/30213) | Tools: `audit_dump` skips helper ELFs that a title opens as files, not modules (Second Coat and Prospero Disk stopped the whole audit) |
+| ✅ | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
+| ✅ | [#24311](https://github.com/boykopovar/AnyPS5/pull/24311) | `guest_math`: read only the standard exception flags (failed on every macOS run) |
 | ✅ | [#27801](https://github.com/boykopovar/AnyPS5/pull/27801) | libkernel: `sceKernelRaiseException` waits while the target thread blocks the signal (tested on Windows, Linux and macOS) |
 | ✅ | [#28369](https://github.com/boykopovar/AnyPS5/pull/28369) | libkernel: timed waits keep `errno` on macOS (`guest_event_flag_wake` aborted on every run) |
 | ✅ | [#28511](https://github.com/boykopovar/AnyPS5/pull/28511) | AGC tests: the null image tests no longer fail on GPUs without null descriptors (MoltenVK), where the image size query reads the 1×1 placeholder |
@@ -113,7 +114,7 @@
 | Game | Result |
 |---|---|
 | [PS5SX2](https://github.com/boykopovar/AnyPS5/pull/27140#pullrequestreview-6072198106) | Its PS2 system menu stops at four points on Windows: PCSX2's fastmem faults (#26653), a SIGPROF from its own profiler (#27140), a `v_interp_mov` P10 read (#1413, fixed by #27327) and NGG line lists (#26600). With the four, and no local workaround, it reaches its language screen at ~10 FPS; without #26600 or #27140 it stops 2 of 2 times. [Where the frame goes](https://github.com/boykopovar/AnyPS5/issues/25912#issuecomment-7198082557): 38 GPU round trips per frame |
-| PS5 OpenGL Showcase ([RTX 2060](https://github.com/boykopovar/AnyPS5/issues/28306#issuecomment-7340675892), [Nsight](https://github.com/boykopovar/AnyPS5/issues/28306#issuecomment-7341214748)) | Slow particle dispatch on NVIDIA (#28306): the RTX 2060 (Turing) takes 17–21 ms on it, like the newer RTX 5060 Ti and 5070. A Nsight GPU Trace shows why: the dispatch reads and writes system memory over PCIe, and its warps sit waiting (79 % of warp slots, 0.13 % instruction issue) |
+| PS5 OpenGL Showcase ([RTX 2060](https://github.com/boykopovar/AnyPS5/issues/28306#issuecomment-7340675892), [Nsight](https://github.com/boykopovar/AnyPS5/issues/28306#issuecomment-7341214748)) | Slow particle dispatch on NVIDIA (#28306): the RTX 2060 (Turing) takes 17–21 ms on it, like the newer RTX 5060 Ti and 5070. A Nsight GPU Trace shows why: the dispatch reads and writes system memory over PCIe, and its warps sit waiting (79 % of warp slots, 0.13 % instruction issue). Closed as fixed by #16831 |
 | [SmartTube](https://github.com/boykopovar/AnyPS5/discussions/17046#discussioncomment-20075554) | Windows / RTX 2060: builds its home feed and reaches its Sign in page with the QR and device code at 60 FPS on `main` since 2026-12-01 (it used to stay on "Loading code...") |
 | [15 mesh-shader titles](https://github.com/boykopovar/AnyPS5/pull/17611#pullrequestreview-6006646487) | With #17611 on macOS, 8 that stopped on `main` now start (SpeedBreaker, PSXS5, SwanStation, DevilutionX, PSFlyCast, OGBox, Mario 64, FBNeo); the four N64 recompilations ask for 8x MSAA, which the Mac does not offer |
 | [Crux2](https://github.com/boykopovar/AnyPS5/discussions/18182#discussioncomment-19796785) | First macOS report: needs `ROSETTA_ADVERTISE_AVX=1` to pass its AVX2 check, then stops at its first present on mesh shaders (#17611) |
