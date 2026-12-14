@@ -14,7 +14,7 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 27 merged, 2 in review, 20 reports" width="48%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 28 merged, 1 in review, 20 reports" width="48%"></a>
   <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 2 merged, 2 in review, 3 reviews" width="48%"></a>
 </p>
 
@@ -47,22 +47,22 @@
 </details>
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (2)</summary>
+<summary>🔄 <b>Pull requests in review</b> (1)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
 | 👍 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
-| 👍 | [#28752](https://github.com/boykopovar/AnyPS5/pull/28752) | Windows: the last four host shared mutexes (pthread semaphore registry, AGC map import gate, user service callbacks, rejected texture cache) are primed, so a concurrent first lock still excludes |
 
 👍 approved · 🟡 in review · 🔧 changes made, waiting for re-review
 
 </details>
 
 <details>
-<summary>✅ <b>Merged pull requests</b> (27)</summary>
+<summary>✅ <b>Merged pull requests</b> (28)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| ✅ | [#28752](https://github.com/boykopovar/AnyPS5/pull/28752) | Windows: the last four host shared mutexes (pthread semaphore registry, AGC map import gate, user service callbacks, rejected texture cache) are primed, so a concurrent first lock still excludes |
 | ✅ | [#30213](https://github.com/boykopovar/AnyPS5/pull/30213) | Tools: `audit_dump` skips helper ELFs that a title opens as files, not modules (Second Coat and Prospero Disk stopped the whole audit) |
 | ✅ | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
 | ✅ | [#24311](https://github.com/boykopovar/AnyPS5/pull/24311) | `guest_math`: read only the standard exception flags (failed on every macOS run) |
