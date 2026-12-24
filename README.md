@@ -14,7 +14,7 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 28 merged, 1 in review, 20 reports" width="48%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 28 merged, 2 in review, 20 reports" width="48%"></a>
   <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 2 merged, 2 in review, 3 reviews" width="48%"></a>
 </p>
 
@@ -30,13 +30,14 @@
 #### AnyPS5
 
 <details>
-<summary>🏆 <b>More results</b> (9)</summary>
+<summary>🏆 <b>More results</b> (10)</summary>
 
 | | Result |
 |---|---|
 | 🎮 | Syobon Action from 7.5 to 29.5 FPS under Rosetta ([#21766](https://github.com/boykopovar/AnyPS5/pull/21766), merged) |
 | 🎮 | Half-Life (XashPS5) reaches its first map on macOS (with #17611) and on Windows at 60 FPS ([#25658](https://github.com/boykopovar/AnyPS5/pull/25658), merged) |
 | 🎮 | Savage Wind (Breath of the Wild port) no longer crashes at startup on macOS ([#25091](https://github.com/boykopovar/AnyPS5/pull/25091), merged) |
+| 🔍 | PSFlyCast: found the cause of the black boxes left with #32393 and sent a fix for it, with a test ([comment](https://github.com/boykopovar/AnyPS5/pull/32393#issuecomment-8014738069)) |
 | 🔍 | GBCXY (Game Boy emulator) freeze traced to the known use-after-free of #8648: a third title, and it hangs instead of stopping ([comment](https://github.com/boykopovar/AnyPS5/issues/8648#issuecomment-7230452401)) |
 | 🔍 | PS5SX2 frame time measured: 38 GPU round trips per frame, and a fast/slow start mode ([#25912](https://github.com/boykopovar/AnyPS5/issues/25912#issuecomment-7216827537)) |
 | 🔍 | Afterglow on NVIDIA: found the change that broke `APS5_ASYNC_PIPELINE_WORDS` ([#26186](https://github.com/boykopovar/AnyPS5/issues/26186)) |
@@ -47,10 +48,11 @@
 </details>
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (1)</summary>
+<summary>🔄 <b>Pull requests in review</b> (2)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| 🟡 | [#32409](https://github.com/boykopovar/AnyPS5/pull/32409) | AGC: the first write of a tiled image from 1 to 64 MiB reaches guest memory before its label (Homebrew Mania read black pixels at start-up and stopped; with this and #31890 it reaches its menu) |
 | 👍 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
 
 👍 approved · 🟡 in review · 🔧 changes made, waiting for re-review
