@@ -14,7 +14,7 @@
 <p align="center">I fix bugs, add regression tests and test other contributors' pull requests<br>on Windows (RTX 2060), macOS (Apple M4) and Linux (WSL2).</p>
 
 <p align="center">
-  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 28 merged, 2 in review, 20 reports" width="48%"></a>
+  <a href="https://github.com/boykopovar/AnyPS5"><img src="card-anyps5.svg" alt="AnyPS5: 29 merged, 1 in review, 20 reports" width="48%"></a>
   <a href="https://github.com/ggml-org/llama.cpp"><img src="card-llamacpp.svg" alt="llama.cpp: 2 merged, 2 in review, 3 reviews" width="48%"></a>
 </p>
 
@@ -48,11 +48,10 @@
 </details>
 
 <details>
-<summary>🔄 <b>Pull requests in review</b> (2)</summary>
+<summary>🔄 <b>Pull requests in review</b> (1)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
-| 🟡 | [#32409](https://github.com/boykopovar/AnyPS5/pull/32409) | AGC: the first write of a tiled image from 1 to 64 MiB reaches guest memory before its label (Homebrew Mania read black pixels at start-up and stopped; with this and #31890 it reaches its menu) |
 | 👍 | [#25017](https://github.com/boykopovar/AnyPS5/pull/25017) | libkernel: `SOCK_SEQPACKET` socketpairs on macOS (Parallax Browser gets past its socket probe) |
 
 👍 approved · 🟡 in review · 🔧 changes made, waiting for re-review
@@ -60,10 +59,11 @@
 </details>
 
 <details>
-<summary>✅ <b>Merged pull requests</b> (28)</summary>
+<summary>✅ <b>Merged pull requests</b> (29)</summary>
 
 | | Pull request | What it does |
 |---|---|---|
+| ✅ | [#32409](https://github.com/boykopovar/AnyPS5/pull/32409) | AGC: the first write of a tiled image from 1 to 64 MiB reaches guest memory before its label (Homebrew Mania read black pixels at start-up and stopped; with this and #31890 it reaches its menu) |
 | ✅ | [#28752](https://github.com/boykopovar/AnyPS5/pull/28752) | Windows: the last four host shared mutexes (pthread semaphore registry, AGC map import gate, user service callbacks, rejected texture cache) are primed, so a concurrent first lock still excludes |
 | ✅ | [#30213](https://github.com/boykopovar/AnyPS5/pull/30213) | Tools: `audit_dump` skips helper ELFs that a title opens as files, not modules (Second Coat and Prospero Disk stopped the whole audit) |
 | ✅ | [#27330](https://github.com/boykopovar/AnyPS5/pull/27330) | libc: Windows memory hints in the system reserved range are placed at the hint (ProsperoCraft's JVM starts) |
