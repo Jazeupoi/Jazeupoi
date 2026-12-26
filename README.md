@@ -30,13 +30,14 @@
 #### AnyPS5
 
 <details>
-<summary>🏆 <b>More results</b> (10)</summary>
+<summary>🏆 <b>More results</b> (11)</summary>
 
 | | Result |
 |---|---|
 | 🎮 | Syobon Action from 7.5 to 29.5 FPS under Rosetta ([#21766](https://github.com/boykopovar/AnyPS5/pull/21766), merged) |
 | 🎮 | Half-Life (XashPS5) reaches its first map on macOS (with #17611) and on Windows at 60 FPS ([#25658](https://github.com/boykopovar/AnyPS5/pull/25658), merged) |
 | 🎮 | Savage Wind (Breath of the Wild port) no longer crashes at startup on macOS ([#25091](https://github.com/boykopovar/AnyPS5/pull/25091), merged) |
+| 🔍 | SuperTuxKart on Windows: found what triggers the 0.4 s stalls of the opt-in label traps in #30944 and sent a patch, merged with it: 5–7 stalls per 10 s became 0–1 ([comment](https://github.com/boykopovar/AnyPS5/pull/30944#issuecomment-7996085341)) |
 | 🔍 | PSFlyCast: found the cause of the black boxes left with #32393 and sent a fix for it, with a test ([comment](https://github.com/boykopovar/AnyPS5/pull/32393#issuecomment-8014738069)) |
 | 🔍 | GBCXY (Game Boy emulator) freeze traced to the known use-after-free of #8648: a third title, and it hangs instead of stopping ([comment](https://github.com/boykopovar/AnyPS5/issues/8648#issuecomment-7230452401)) |
 | 🔍 | PS5SX2 frame time measured: 38 GPU round trips per frame, and a fast/slow start mode ([#25912](https://github.com/boykopovar/AnyPS5/issues/25912#issuecomment-7216827537)) |
